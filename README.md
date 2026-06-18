@@ -19,7 +19,7 @@
 - Flutter
 - SharedPreferences
 - Python BeautifulSoup
-- GitHub
+
 
 ## 作者
 
