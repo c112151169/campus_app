@@ -21,7 +21,4 @@
 - Python BeautifulSoup
 
 
-## 作者
 
-劉禹鋒
-國立高雄科技大學 資訊工程系
